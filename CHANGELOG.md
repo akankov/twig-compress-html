@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.3] — 2026-12-09
+
+### Security
+
+- Require Twig 3.31.1 or later in the 3.x series. This excludes releases
+  affected by the November 2026 Twig sandbox and autoescaping advisories.
+
 ## [1.4.2] — 2026-06-30
 
 ### Security
