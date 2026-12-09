@@ -11,8 +11,8 @@ A Twig 3 extension wrapping [`akankov/html-min`](https://packagist.org/packages/
 ## Requirements
 
 - PHP `8.3.* || 8.4.* || 8.5.*`
-- `twig/twig` `^3.0`
-- `akankov/html-min` `^2.9`
+- `twig/twig` `^3.31.1`
+- `akankov/html-min` `^2.11`
 
 ## Install
 
